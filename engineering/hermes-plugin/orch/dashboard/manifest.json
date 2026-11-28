@@ -1,0 +1,8 @@
+{
+  "name": "orch",
+  "label": "Orch",
+  "description": "Backend for hermes-orch: roles, pipelines, tasks and approvals from the Desktop app.",
+  "version": "0.1.0",
+  "tab": {"hidden": true},
+  "api": "plugin_api.py"
+}
